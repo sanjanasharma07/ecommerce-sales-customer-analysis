@@ -14,6 +14,14 @@ The objective was to analyse raw e-commerce transaction data, identify meaningfu
 - Seaborn
 - Jupyter Notebook
 
+## Dataset Information
+
+- **Dataset:** Online Retail II
+- **Source:** UCI Machine Learning Repository
+- **Creator:** Daqing Chen
+- **Licence:** CC BY 4.0
+- **Dataset Link:** https://archive.ics.uci.edu/dataset/502/online+retail+ii
+
 ## Data Cleaning & Analysis
 - Processed 525,461 transaction records and retained 400,916 valid records.
 - Handled missing values and duplicate records.
